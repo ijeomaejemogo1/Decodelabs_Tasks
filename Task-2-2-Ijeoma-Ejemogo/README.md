@@ -10,6 +10,4 @@ Explored the cleaned sales dataset to identify patterns and generate insights. T
 
 - Customer purchasing patterns.
 
-- Referral sources and payment methods.
-
-- Revenue trends across different years.
+- Revenue across the different products and referral sources.
